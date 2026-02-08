@@ -1,0 +1,7 @@
+2026-02-07 19:45:50,452 | INFO | Epoch 1 | Avg Loss 0.3951
+2026-02-07 19:48:42,603 | INFO | Epoch 2 | Avg Loss 0.2487
+2026-02-07 19:51:30,524 | INFO | Epoch 3 | Avg Loss 0.2483
+2026-02-07 19:54:18,806 | INFO | Epoch 4 | Avg Loss 0.2423
+2026-02-07 19:57:07,119 | INFO | Epoch 5 | Avg Loss 0.2027
+2026-02-07 19:59:56,323 | INFO | Epoch 6 | Avg Loss 0.2038
+2026-02-07 19:59:56,455 | INFO | Stage-3 Attention training completed

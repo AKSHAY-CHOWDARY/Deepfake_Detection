@@ -1,0 +1,27 @@
+2026-02-08 12:04:23,021 | INFO | Training Stage-4 Spatial Prototype Attention from scratch
+2026-02-08 12:07:18,678 | INFO | Epoch 01 | Avg Loss 0.5549
+2026-02-08 12:09:58,109 | INFO | Epoch 02 | Avg Loss 0.3228
+2026-02-08 12:12:36,312 | INFO | Epoch 03 | Avg Loss 0.2621
+2026-02-08 12:17:48,020 | INFO | Epoch 04 | Avg Loss 0.2790
+2026-02-08 12:20:27,017 | INFO | Epoch 05 | Avg Loss 0.2592
+2026-02-08 12:23:05,431 | INFO | Epoch 06 | Avg Loss 0.2749
+2026-02-08 12:25:43,722 | INFO | Epoch 07 | Avg Loss 0.2667
+2026-02-08 12:32:07,961 | INFO | Epoch 08 | Avg Loss 0.2457
+2026-02-08 12:34:48,073 | INFO | Epoch 09 | Avg Loss 0.2924
+2026-02-08 12:37:25,897 | INFO | Epoch 10 | Avg Loss 0.2404
+2026-02-08 12:40:04,367 | INFO | Epoch 11 | Avg Loss 0.2343
+2026-02-08 12:42:41,004 | INFO | Epoch 12 | Avg Loss 0.2223
+2026-02-08 12:45:16,413 | INFO | Epoch 13 | Avg Loss 0.2593
+2026-02-08 12:47:51,739 | INFO | Epoch 14 | Avg Loss 0.2657
+2026-02-08 12:50:38,859 | INFO | Epoch 15 | Avg Loss 0.2695
+2026-02-08 12:53:30,460 | INFO | Epoch 16 | Avg Loss 0.2790
+2026-02-08 12:56:11,707 | INFO | Epoch 17 | Avg Loss 0.2570
+2026-02-08 12:58:50,513 | INFO | Epoch 18 | Avg Loss 0.2334
+2026-02-08 13:01:28,784 | INFO | Epoch 19 | Avg Loss 0.2547
+2026-02-08 13:04:07,693 | INFO | Epoch 20 | Avg Loss 0.2430
+2026-02-08 13:06:45,750 | INFO | Epoch 21 | Avg Loss 0.2582
+2026-02-08 13:09:37,528 | INFO | Epoch 22 | Avg Loss 0.2594
+2026-02-08 13:12:21,098 | INFO | Epoch 23 | Avg Loss 0.2446
+2026-02-08 13:15:04,891 | INFO | Epoch 24 | Avg Loss 0.2265
+2026-02-08 13:17:48,714 | INFO | Epoch 25 | Avg Loss 0.2519
+2026-02-08 13:17:48,831 | INFO | Stage-4 Spatial Prototype Attention training completed

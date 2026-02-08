@@ -1,0 +1,13 @@
+2026-02-07 12:43:57,987 | INFO | Epoch 1 | Avg Loss 0.2477
+2026-02-07 12:55:55,751 | INFO | Epoch 2 | Avg Loss 0.2252
+2026-02-07 13:07:13,367 | INFO | Epoch 3 | Avg Loss 0.2165
+2026-02-07 13:18:04,086 | INFO | Epoch 4 | Avg Loss 0.1784
+2026-02-07 13:29:03,182 | INFO | Epoch 5 | Avg Loss 0.1955
+2026-02-07 13:53:14,310 | INFO | Epoch 6 | Avg Loss 0.2168
+2026-02-07 13:59:26,531 | INFO | Epoch 7 | Avg Loss 0.1987
+2026-02-07 14:05:37,902 | INFO | Epoch 8 | Avg Loss 0.1811
+2026-02-07 14:11:46,613 | INFO | Epoch 9 | Avg Loss 0.1688
+2026-02-07 19:13:15,272 | INFO | Epoch 10 | Avg Loss 0.1531
+2026-02-07 19:19:26,781 | INFO | Epoch 11 | Avg Loss 0.1388
+2026-02-07 19:29:15,367 | INFO | Epoch 12 | Avg Loss 0.1433
+2026-02-07 19:35:29,496 | INFO | Epoch 13 | Avg Loss 0.1524

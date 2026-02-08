@@ -1,0 +1,4 @@
+2026-02-07 11:13:24,352 | INFO | Using device: cpu
+2026-02-07 11:13:24,359 | INFO | FrameDataset loaded with 1432 videos from dataset/train
+2026-02-07 11:13:24,364 | INFO | FrameDataset loaded with 179 videos from dataset/val
+2026-02-07 11:14:19,861 | INFO | Epoch 1 | Batch 0/45 | Loss 0.6245

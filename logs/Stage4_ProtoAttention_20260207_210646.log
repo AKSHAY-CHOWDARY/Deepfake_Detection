@@ -1,0 +1,6 @@
+2026-02-07 21:06:48,464 | INFO | Resumed training from checkpoints/video_proto_attention_epoch_11.pth
+2026-02-07 21:10:25,441 | INFO | Epoch 12 | Avg Loss 0.4693
+2026-02-07 21:13:34,210 | INFO | Epoch 13 | Avg Loss 0.4591
+2026-02-07 21:16:35,930 | INFO | Epoch 14 | Avg Loss 0.4448
+2026-02-07 21:19:36,647 | INFO | Epoch 15 | Avg Loss 0.4340
+2026-02-07 21:19:36,764 | INFO | Stage-4 Prototype-Aware Attention training completed
